@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI-Based Pedestrian Safety System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>AI-Based Pedestrian Safety System</h1>
+
+<div class="panel">
+  <label>
+    <input type="checkbox" id="pedestrianToggle">
+    Pedestrian Detected
+  </label>
+
+  <p id="aiMessage">
+    AI Status: No pedestrian detected. Vehicles can move safely.
+  </p>
+</div>
+
+<canvas id="simCanvas" width="700" height="400"></canvas>
+
+<p class="note">
+  This simulation shows how AI detects pedestrians and stops vehicles to ensure safety.
+</p>
+
+<script src="script.js"></script>
+</body>
+</html>

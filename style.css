@@ -1,0 +1,32 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #e8f5e9;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  color: #1b5e20;
+}
+
+.panel {
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+#aiMessage {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #2e7d32;
+}
+
+canvas {
+  border: 3px solid #333;
+  margin-top: 10px;
+}
+
+.note {
+  margin-top: 15px;
+  font-size: 14px;
+}
